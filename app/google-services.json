@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "384330741494",
+    "project_id": "huellitas-beadb",
+    "storage_bucket": "huellitas-beadb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384330741494:android:0ed16e0d6dc1b691201ed7",
+        "android_client_info": {
+          "package_name": "com.example.huellitas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWsU1IJXGqcjwgNy3inoL5h6viFqKZORk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
